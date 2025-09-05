@@ -187,3 +187,7 @@ The internship task objective of building a script and sample report has been ac
 2. Sample Data File: data.csv
 
 3. Generated Report: Automated_Report.pdf
+
+#OUTPUT:
+
+<img width="1920" height="1008" alt="Image" src="https://github.com/user-attachments/assets/8b99e1dd-8523-4bad-b577-c74b1a5e0713" />
