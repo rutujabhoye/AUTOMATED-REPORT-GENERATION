@@ -191,3 +191,6 @@ The internship task objective of building a script and sample report has been ac
 #OUTPUT:
 
 <img width="1920" height="1008" alt="Image" src="https://github.com/user-attachments/assets/8b99e1dd-8523-4bad-b577-c74b1a5e0713" />
+
+<img width="1920" height="1008" alt="Image" src="https://github.com/user-attachments/assets/2a65113e-38e5-4e5f-8496-30832c20247e" />
+
