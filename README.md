@@ -196,3 +196,5 @@ The internship task objective of building a script and sample report has been ac
 
 <img width="1920" height="1008" alt="Image" src="https://github.com/user-attachments/assets/07bd30d4-6201-48c9-9d81-c196e2385c52" />
 
+<img width="1920" height="1008" alt="Image" src="https://github.com/user-attachments/assets/b35ad15a-699c-4019-ac60-44f5e041883e" />
+
